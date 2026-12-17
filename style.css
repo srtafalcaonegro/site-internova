@@ -213,3 +213,5 @@ a.cartao:hover::after{opacity:1;transform:translateX(4px)}
 .faixa-tech:hover div{animation-play-state:paused}
 @keyframes rola{to{transform:translateX(-50%)}}
 .preco.consulta{font-size:28px;color:var(--nova)}
+
+.pacote .de{font:500 14px var(--mono);color:var(--tx3);margin-bottom:2px}.pacote .de s{text-decoration-color:var(--nova)}
