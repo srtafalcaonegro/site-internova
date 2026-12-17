@@ -90,6 +90,7 @@ section{padding:96px 0}
 .print .barra i{width:10px;height:10px;border-radius:50%;background:#4a2a38}
 .print .barra em{font-style:normal;margin-left:10px;background:rgba(255,255,255,.05);border-radius:6px;padding:2px 10px}
 .print .tela{aspect-ratio:16/10;background:radial-gradient(circle at 30% 30%,rgba(255,184,107,.12),transparent 60%);display:grid;place-items:center;text-align:center;padding:24px;color:var(--tx3);font:14px var(--mono)}
+.print{display:block;text-decoration:none;transition:transform .3s}.print:hover{transform:translateY(-4px)}.print img{display:block;width:100%;height:auto}
 .exemplo ul{list-style:none;display:grid;gap:12px;margin:22px 0 30px;color:var(--tx2)}
 .exemplo li{padding-left:28px;position:relative}
 .exemplo li::before{content:"✦";position:absolute;left:0;top:0;color:var(--nova)}
