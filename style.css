@@ -189,6 +189,7 @@ a.cartao:hover::after{opacity:1;transform:translateX(4px)}
 @media (max-width:900px){
   header .box{flex-wrap:wrap;height:auto;padding-top:12px;padding-bottom:0}
   nav{display:flex;order:3;width:100%;overflow-x:auto;gap:22px;padding:10px 0 12px;font-size:13px;white-space:nowrap}
+  nav a{flex:none}
   .feat{grid-template-columns:1fr;gap:24px}
   .cartoes.duas{grid-template-columns:1fr}
   .feat.inv .foto{order:0}
